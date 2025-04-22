@@ -9,7 +9,7 @@
 
 **Somos un grupo de estudiantes del ISPC, cohorte 2023, que estamos llevando a cabo el proyecto:**
 
-## 🛒 **Tienda de Compra Animati App **
+## 🛒 **Tienda de Compra Animati App y Animati Web**
 
 ---
 
@@ -36,7 +36,7 @@
 | Dalila Macarena | Palomeque | [DalilaPalomeque](https://github.com/DalilaPalomeque) | `Dalila-Palomeque` |
 | Gabriel    | De Nieto      | [GabrielNDJ](https://github.com/GabrielNDJ)  | `Gabriel-Nieto` |
 | Emir Alejandro | Sam Sam    | [emir-argcoder](https://github.com/emir-argcoder) | `Emir-Samsam` |
-| Malvina    | Christiansen  | [Malvina989](https://github.com/Malvina989)  | `Malvina-Ch` |
+| Brian Ivan    | Galarza  | [Malvina989](https://github.com/Malvina989)  | `Malvina-Ch` |
 | Uriel Agustin | Rochetti   | [RochettiUriel](https://github.com/RochettiUriel) | `Uriel-Rochetti` |
 
 ---
