@@ -36,7 +36,7 @@
 | Dalila Macarena | Palomeque | [DalilaPalomeque](https://github.com/DalilaPalomeque) | `Dalila-Palomeque` |
 | Gabriel    | De Nieto      | [GabrielNDJ](https://github.com/GabrielNDJ)  | `Gabriel-Nieto` |
 | Emir Alejandro | Sam Sam    | [emir-argcoder](https://github.com/emir-argcoder) | `Emir-Samsam` |
-| Brian Ivan    | Galarza  | [Malvina989](https://github.com/Malvina989)  | `Malvina-Ch` |
+| Brian Ivan    | Galarza  | [Briangalarza12](hhttps://github.com/Briangalarza12)  | `....` |
 | Uriel Agustin | Rochetti   | [RochettiUriel](https://github.com/RochettiUriel) | `Uriel-Rochetti` |
 
 ---
