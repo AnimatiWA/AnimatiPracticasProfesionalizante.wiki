@@ -46,10 +46,6 @@ El objetivo principal del Sprint 0 es establecer las bases para el proyecto "Ani
     - Resolución de dudas y preguntas
 
 ---
-<div align="center">
-  <img src="https://github.com/user-attachments/assets/32af3bca-7efc-450f-8eb8-8a56bf475dc2" alt="20240815" width="200"/>
-</div>
-
 
 
 ## 📌 **Notas y Documentación Adicional**
