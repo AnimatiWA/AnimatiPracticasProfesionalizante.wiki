@@ -1,5 +1,6 @@
-Scrum Master
-
+# **Scrum Master**
+| **Nombre** | **Apellido** | **GitHub** | **Branch** |
+|------------|--------------|------------|------------|
 | Luciana    | Ferace        | [Looser3058](https://github.com/Looser3058) | `Luciana-Ferace` |
 
 # **Developer Team**
