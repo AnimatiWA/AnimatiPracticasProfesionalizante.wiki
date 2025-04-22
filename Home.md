@@ -45,7 +45,7 @@
 **El proyecto está basado en repositorios de la organización:**
 - [**Organizacion**](https://github.com/AnimatiWA)
 - [**AnimatiWeb**](https://github.com/AnimatiWA/AnimatiWeb)
-- [**AnimatiWeb**](https://github.com/AnimatiWA/AnimatiPracticasProfesionalizante)
+- [**AnimatiPracticaProfesionalizante**](https://github.com/AnimatiWA/AnimatiPracticasProfesionalizante)
 
 
 ---
