@@ -37,8 +37,8 @@ El objetivo principal del Sprint 0 es establecer las bases para el proyecto "Ani
 
 ## 🕒 **Weekly Meetings - Reuniones Semanales**
 
-- ### [**Reunión 1: Inicio del Sprint 0**](#)
-  - **Fecha:** 21/04/2025
+- ### [**Reunión 1: Sprint Planning**](#)
+  - **Fecha:** 24/04/2025 (Se corrió a esta fecha por temas organizacionales del equipo)
   - **Agenda:**
     - Presentación y reorganización de roles
     - Revisión de los objetivos del Sprint 0
