@@ -16,3 +16,4 @@
 | Emir Alejandro | Sam Sam    | [emir-argcoder](https://github.com/emir-argcoder) | `Emir-Samsam` |
 | Brian Ivan   | Galarza  | [Briangalarza12](https://github.com/Briangalarza12)  | `....`|
 | Uriel Agustin | Rochetti   | [RochettiUriel](https://github.com/RochettiUriel) | `Uriel-Rochetti` |
+| Noe Andrea | velazquez   | [NoeVlezquez](https://github.com/NoeVelazquez) | `....` |
