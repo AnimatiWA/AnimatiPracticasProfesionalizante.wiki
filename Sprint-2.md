@@ -1,4 +1,7 @@
-•	Sprint Planning 
+•	Sprint Planning
+
 •	Daily scrum
+
 •	Sprint review
+
 •	Restrospectiva
