@@ -1,7 +1,7 @@
 # **ANIMATI APP**
 <img src="https://github.com/user-attachments/assets/2e8f1af4-a839-4125-8dd0-aa43c70e0ce6" alt="Imagen del Proyecto" width="300"/>
 
-## AnimatiApp es una aplicación móvil diseñada para la librería Animati, especializada en la venta de stickers, cubecraft, anotadores, entre otros productos. La aplicación permite a los usuarios navegar fácilmente entre distintas secciones: la página de inicio, la galería de productos, la pantalla de contacto, así como las pantallas de registro y login. A través de AnimatiApp, los clientes pueden explorar el catálogo de productos, registrarse, iniciar sesión y ponerse en contacto directamente con la tienda para realizar compras de forma eficiente y rápida.
+** AnimatiApp es una aplicación móvil diseñada para la librería Animati, especializada en la venta de stickers, cubecraft, anotadores, entre otros productos. La aplicación permite a los usuarios navegar fácilmente entre distintas secciones: la página de inicio, la galería de productos, la pantalla de contacto, así como las pantallas de registro y login. A través de AnimatiApp, los clientes pueden explorar el catálogo de productos, registrarse, iniciar sesión y ponerse en contacto directamente con la tienda para realizar compras de forma eficiente y rápida.
 
 ---
 
