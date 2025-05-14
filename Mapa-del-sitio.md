@@ -1,1 +1,1 @@
-![Mapa del sitio Web Animati Papeleria](https://drive.google.com/file/d/1LUKwUomezZnl-NGSC4JdX7T0b10PhXc6/view?usp=sharing)
+![](https://drive.google.com/file/d/1LUKwUomezZnl-NGSC4JdX7T0b10PhXc6/view?usp=sharing)
