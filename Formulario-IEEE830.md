@@ -4,7 +4,7 @@
 
 - **Título:** ANIMATI APP
 - **Fecha:** 2025
-- **Revisión:** 1.0.0
+- **Revisión:** 1.0.4
 - **Autores:** Equipo AnimatiWA
 - **Verificado por:** Equipo de Pruebas Animati
 
