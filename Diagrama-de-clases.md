@@ -1,3 +1,4 @@
 # 🗺️ Diagrama de clases - Animati Web
 
-![Diagrama de clases](https://github.com/user-attachments/assets/970d971b-ad2e-46aa-9f0b-27a5ff8dfbf9)
+![Diagrama sin título drawio](https://github.com/user-attachments/assets/07e81022-dd99-4da9-8d8f-3a1dcd8c94cb)
+
