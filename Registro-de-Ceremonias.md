@@ -1,9 +1,3 @@
-# 📋 Registro de Ceremonias
-
-Dalila Palomeque edited this page yesterday · 1 revision
-
----
-
 ## 🟢 SPRINT 0
 
 **Scrum Planning** - Inicio 11/04/2025 - Cierre 21/04/2025 🗓️  
