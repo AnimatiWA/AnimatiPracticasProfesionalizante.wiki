@@ -1,6 +1,6 @@
 ## 🟢 SPRINT 0
 
-**Scrum Planning** - Inicio 11/04/2025 - Cierre 21/04/2025 🗓️  
+**Scrum Planning** - Cierre 22/04/2025 🗓️  
 **Requerimientos del Sprint 0:** Se definieron los objetivos iniciales del proyecto Animati, incluyendo la re-organización del equipo, creación del repositorio principal y planificación inicial en el tablero Kanban. También se comenzó a trabajar en la estructura básica de la documentación del proyecto.
 
 ### 🗓️ Daily 11/04  
@@ -36,7 +36,7 @@ Se priorizó el entendimiento del problema y la planificación general del proye
 
 ## 🟢 SPRINT 1
 
-**Scrum Planning** - Inicio 10/05/2024 - Cierre 24/05/2024 🗓️  
+**Scrum Planning** - Cierre 14/05/2024 🗓️  
 **Requerimientos del Sprint 1:** En este sprint se planificaron y organizaron las tareas iniciales del desarrollo, priorizando la definición clara de las Historias de Usuario, la asignación de tareas por habilidades y la gestión del Sprint Backlog. Se realizaron reuniones para el seguimiento del avance de tareas y resolución de dudas técnicas entre los integrantes.
 
 ### 🗓️ Daily 10/05  
