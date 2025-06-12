@@ -51,6 +51,52 @@ Se priorizó el entendimiento del problema y la planificación general del proye
 - Algunas consultas quedaron pendientes para próximos encuentros.  
 ![WhatsApp Image 2025-05-14 at 9 14 34 PM](https://github.com/user-attachments/assets/3ff25a48-3b13-4958-8a45-23a636b37d47)
 
+## 🟢 SPRINT 2
+
+**Scrum Planning** – Cierre 14/05/2025 🗓️  
+**Requerimientos del Sprint 2:** Implementar el panel de administración en la app móvil, desarrollar el flujo de registro y autenticación de usuarios, y reforzar la documentación y pruebas de UX/UI.
+
+### 🗓️ Daily 04/05  
+- Refinamiento del Sprint Backlog y asignación de tareas por rol.  
+- Diseño de wireframes para el admin panel en React Native.  
+- Definición de endpoints REST para registro, login y gestión de usuarios.  
+
+### 🗓️ Daily 06/05  
+- Backend: API de registro de usuarios con hashing de contraseñas y validaciones.  
+- Frontend móvil: pantallas de registro y login, navegación protegida con Context API.  
+- Configuración de almacenamiento seguro de tokens (SecureStore).  
+
+### 🗓️ Daily 08/05  
+- Desarrollo de componentes del admin panel: lista de usuarios y detalle de perfil.  
+- Integración de JWT para autenticación y manejo de sesiones.  
+- Pruebas iniciales en dispositivos físicos: registro, login y logout.  
+
+### 🗓️ Daily 10/05  
+- Funcionalidad en admin panel para editar roles y activar/desactivar cuentas.  
+- Creación de tests unitarios para endpoints de usuario y componentes críticos.  
+- Corrección de bugs en validación de formularios y manejo de errores.  
+
+### 🗓️ Daily 12/05  
+- Ajustes de estilo y accesibilidad en el admin panel.  
+- Actualización de la Wiki: rutas de API, esquema de usuario y guía de uso.  
+- Preparación de la demo interna: selección de casos de prueba y capturas.  
+
+### ✅ Review  
+- Demostrado flujo completo de registro, autenticación y gestión de usuarios.  
+- Historias de usuario del sprint completadas y validadas.  
+- Feedback positivo sobre usabilidad y robustez de la autenticación.  
+
+### 🔁 Retrospective  
+- ✅ Lo que se hizo bien:  
+  1. Coordinación efectiva entre backend y frontend.  
+  2. Comunicación fluida con el equipo de QA.  
+- ⚠️ A mejorar:  
+  1. Estimación más precisa de la complejidad de formularios.  
+  2. Mayor cobertura de pruebas de integración continua (CI).  
+- 📌 Plan de acción:  
+  1. Definir criterios de aceptación detallados para futuros formularios.  
+  2. Configurar pipelines de pruebas automáticas antes del siguiente sprint.  
+
 
 
 
