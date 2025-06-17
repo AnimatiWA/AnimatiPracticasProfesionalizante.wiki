@@ -122,7 +122,7 @@ Se priorizó el entendimiento del problema y la planificación general del proye
 - Se plantean los avances y lo que falta por resolver
 
 ### 🗓️ Daily 17/06  
-- Se actualiza la wiki, y se revisa la documentacion faltante.
+- Se actualiza la wiki, y se revisa que este toda la documentacion.
 
 
 
