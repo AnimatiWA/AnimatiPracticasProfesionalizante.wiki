@@ -53,34 +53,43 @@ Se priorizó el entendimiento del problema y la planificación general del proye
 
 ## 🟢 SPRINT 2
 
-**Scrum Planning** – Cierre 14/05/2025 🗓️  
+**Scrum Planning** – Cierre 04/06/2025 🗓️  
 **Requerimientos del Sprint 2:** Implementar el panel de administración en la app móvil, desarrollar el flujo de registro y autenticación de usuarios, y reforzar la documentación y pruebas de UX/UI.
 
-### 🗓️ Daily 04/05  
+### 🗓️ Daily 13/05  
 - Refinamiento del Sprint Backlog y asignación de tareas por rol.  
 - Diseño de wireframes para el admin panel en React Native.  
 - Definición de endpoints REST para registro, login y gestión de usuarios.  
 
-### 🗓️ Daily 06/05  
+### 🗓️ Daily 15/05  
 - Backend: API de registro de usuarios con hashing de contraseñas y validaciones.  
 - Frontend móvil: pantallas de registro y login, navegación protegida con Context API.  
 - Configuración de almacenamiento seguro de tokens (SecureStore).  
 
-### 🗓️ Daily 08/05  
+### 🗓️ Daily 18/05  
 - Desarrollo de componentes del admin panel: lista de usuarios y detalle de perfil.  
 - Integración de JWT para autenticación y manejo de sesiones.  
 - Pruebas iniciales en dispositivos físicos: registro, login y logout.  
 
-### 🗓️ Daily 10/05  
+### 🗓️ Daily 20/05  
 - Funcionalidad en admin panel para editar roles y activar/desactivar cuentas.  
 - Creación de tests unitarios para endpoints de usuario y componentes críticos.  
 - Corrección de bugs en validación de formularios y manejo de errores.  
 
-### 🗓️ Daily 12/05  
+### 🗓️ Daily 22/05  
 - Ajustes de estilo y accesibilidad en el admin panel.  
 - Actualización de la Wiki: rutas de API, esquema de usuario y guía de uso.  
 - Preparación de la demo interna: selección de casos de prueba y capturas.  
 
+### 🗓️ Daily 26/05  
+- Ajustes y revision de boton arrepentimiento.  
+- Actualización de la Wiki: rutas de API, esquema de usuario y guía de uso.  
+- Preparación de la demo interna: selección de casos de prueba y capturas.
+
+### 🗓️ Daily 03/06  
+- Comprobacion de la funciopnalidad general de la App, ajuste de detalles.  
+- Actualización de la Wiki: rutas de API, esquema de usuario y guía de uso.  
+- Preparación de la demo interna: selección de casos de prueba y capturas.
 ### ✅ Review  
 - Demostrado flujo completo de registro, autenticación y gestión de usuarios.  
 - Historias de usuario del sprint completadas y validadas.  
@@ -94,8 +103,29 @@ Se priorizó el entendimiento del problema y la planificación general del proye
   1. Estimación más precisa de la complejidad de formularios.  
   2. Mayor cobertura de pruebas de integración continua (CI).  
 - 📌 Plan de acción:  
-  1. Definir criterios de aceptación detallados para futuros formularios.  
-  2. Configurar pipelines de pruebas automáticas antes del siguiente sprint.  
+  1. Definir criterios de aceptación detallados.    
+
+## 🟢 SPRINT3: Defensa del Proyecto
+
+**Scrum Planning** – Cierre 17/06/2025 🗓️  
+**Requerimientos del Sprint 3:** Completar tareas pendientes.
+
+### 🗓️ Daily 13/06 
+- Refinamiento del Sprint Backlog.  
+- Asignacion de tareas por rol. 
+
+### 🗓️ Daily 15/06  
+- Se plantean los avances y lo que falta por resolver
+- Se redefinen las tareas para lograr resolver los pendientes  
+
+### 🗓️ Daily 15/06  
+- Se plantean los avances y lo que falta por resolver
+
+### 🗓️ Daily 17/06  
+- Se actualiza la wiki, y se revisa la documentacion faltante.
+
+
+
 
 
 
