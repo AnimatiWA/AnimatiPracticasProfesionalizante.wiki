@@ -114,7 +114,7 @@ Se priorizó el entendimiento del problema y la planificación general del proye
 - Refinamiento del Sprint Backlog.  
 - Asignacion de tareas por rol. 
 
-### 🗓️ Daily 15/06  
+### 🗓️ Daily 14/06  
 - Se plantean los avances y lo que falta por resolver
 - Se redefinen las tareas para lograr resolver los pendientes  
 
