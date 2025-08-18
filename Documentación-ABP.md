@@ -4,6 +4,6 @@
   <h2>🚀 Proyecto ABP</h2>
   <p>Encuentra toda la documentación de nuestro proyecto haciendo clic en el siguiente enlace:</p>
 
-  [![📄 Abrir Documento ABP](https://img.shields.io/badge/📄_Proyecto_ABP-blue?style=for-the-badge)](https://docs.google.com/document/d/1x1xk9wxCBI-ZUcWuAJ5M8UGG5XcDKEum/edit)
+  [![📄 Abrir Documento ABP](https://docs.google.com/document/d/1gE7Fj2_06-F1-PTaEuBUoQF4sjuCpnD5/edit?usp=sharing&ouid=113942963066231721411&rtpof=true&sd=true)
 
  </div>
