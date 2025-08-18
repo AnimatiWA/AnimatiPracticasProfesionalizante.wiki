@@ -9,4 +9,3 @@ Esta representación es útil para:
 
 [Mapa del sitio](https://www.canva.com/design/DAGwbfwhup4/PNCf_p_ru7SIplJL2T7qjg/edit?utm_content=DAGwbfwhup4&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
-![Mapa del sitio](https://github.com/user-attachments/assets/e230c9a8-8ecd-47ff-86b9-4a144debef29)
