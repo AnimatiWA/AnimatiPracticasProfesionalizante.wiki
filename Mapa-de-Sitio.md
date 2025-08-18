@@ -7,5 +7,8 @@ Esta representación es útil para:
 * Apoyar la implementación de rutas en el frontend.
 * Facilitar tareas de testing y validación.
 
-[Mapa del sitio](https://www.canva.com/design/DAGwbfwhup4/PNCf_p_ru7SIplJL2T7qjg/edit?utm_content=DAGwbfwhup4&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+
+<img width="1920" height="1080" alt="1" src="https://github.com/user-attachments/assets/5f6744a1-7c35-4ec0-acbc-f32a38aa9ef5" />
+<img width="1920" height="1080" alt="2" src="https://github.com/user-attachments/assets/6278d7c6-212d-4826-82e2-f46dad4c4eea" />
+<img width="1920" height="1080" alt="3" src="https://github.com/user-attachments/assets/2fe21a4d-7b78-453e-a6da-216d8c429966" />
 
