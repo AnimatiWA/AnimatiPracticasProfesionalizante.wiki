@@ -2,13 +2,20 @@
 
 Esta aplicación integra Mercado Pago Checkout Pro para procesar pagos de manera segura, utilizando Angular 17 en el frontend y Django en el backend. El flujo asegura la creación, actualización y visualización de órdenes de compra, con manejo automático de estados mediante webhooks
 
-**Flujo general**
-1. El usuario selecciona productos y se van guardando en el Carrito de Compras.
-1. Botón Pagar permitira efectivizar la compra.
-1. Al presionar Pagar, se solicita al backend la creación de una preferencia de pago de Mercado Pago.
-1. El backend crea la preferencia y responde con pedido_id, init_point (url de pago con los datos del pago)
-1. El frontend abre el checkout de Mercado Pago usando el pedido_id.
-1. El usuario realiza el pago en Mercado Pago.
-1. Se redirige al componente procesando el pago, muestra al usuario que el pago esta en proceso y cada 5s manda un polling para verificar que Mercado Pago ya respondio con estado, asi hasta que recicio la respuesta del mercado pago, y termina el pooling
-1. Mercado Pago notifica a nuestro backend mediante un webhook sobre el estado del pago con dos parametros message, estado.
-1. Cierra el carrito, actualiza el stock, pedidos pasa de pendiente a aprobado
+**Frontend**
+
+1. El usuario elige un producto y hace clic en “Pagar”.
+1. Angular llama a tu backend Django para generar una preferencia de pago.
+1. Esto evita exponer tu access token de Mercado Pago al frontend.
+1. Django devuelve al frontend un init_point o preference_id.
+1. Angular redirige al usuario a Mercado Pago Checkout (web o SDK) usando ese init_point.
+1. Ademas se redirecciona al componente ProcesandoPago, donde se muestra el mensaje "Procesando el pago" . Tambien se inicializa un pooling que solicita cada 5segundos a MercadoPagoService el estado del pago mercadoPagoService.Consultarestadopago cuando estadopago==”aprobado”
+1. El usuario completa el pago en Mercado Pago.
+1. Mercado Pago redirige o notifica a tu backend sobre el resultado, se detiene el pooling y se ejecuta getCarrito(), y si el estado es aprobado 9.	Cierra el carrito, actualiza el stock, pedidos pasa de pendiente a aprobado.
+
+**Backend**
+1. Instalar y configurar mercadopago
+1. Crear un endpoint para generar la preferencia
+1. en views.py se configura la vista para recibir notificaciones de Mercado Pago (webhook)
+
+
