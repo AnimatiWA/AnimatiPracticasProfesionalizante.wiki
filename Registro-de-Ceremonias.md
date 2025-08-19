@@ -124,6 +124,34 @@ Se priorizó el entendimiento del problema y la planificación general del proye
 ### 🗓️ Daily 17/06  
 - Se actualiza la wiki, y se revisa que este toda la documentacion.
 
+# 🎉 Ceremonia del Sprint Final – Animati
+
+Al llegar al final de este proyecto, como equipo de **Animati**, nos tomamos un momento para reflexionar sobre todo lo que vivimos y aprendimos en el proceso.  
+
+Durante este camino:  
+- Nos encontramos con **diferencias de opiniones** que, aunque a veces generaron discusiones, nos ayudaron a enriquecer las ideas y a crecer como grupo.  
+- El **tiempo muchas veces jugó en contra**, obligándonos a organizarnos mejor y a apoyarnos mutuamente para cumplir con los objetivos.  
+- Hubo momentos en los que nos **pisamos con tareas**, pero logramos salir adelante ajustando la comunicación y aprendiendo a coordinarnos más eficientemente.  
+
+---
+
+## 💡 Aspectos positivos  
+- El **compañerismo** fue un valor constante en todo momento.  
+- Siempre existió la **unión del grupo**, incluso en las etapas más complicadas.  
+- Supimos **apoyarnos** y motivarnos cuando alguien tenía dificultades.  
+
+---
+
+## 🔧 Oportunidades de mejora  
+- Mejorar la **organización del tiempo** para evitar apuros de último momento.  
+- Potenciar la **coordinación de tareas** para que cada integrante pueda avanzar sin pisarse con los demás.  
+- Fomentar aún más la **comunicación clara y continua** para optimizar el trabajo en equipo.  
+
+---
+
+👉 **En conclusión**, más allá de los retos y diferencias, como equipo demostramos que podemos trabajar juntos, mantenernos unidos y lograr los objetivos. Este proyecto nos deja no solo una aplicación funcional, sino también una **gran experiencia de aprendizaje compartido**.
+
+
 
 
 
