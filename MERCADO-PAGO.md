@@ -11,7 +11,7 @@ Esta aplicación integra Mercado Pago Checkout Pro para procesar pagos de manera
 1. Angular redirige al usuario a Mercado Pago Checkout (web o SDK) usando ese init_point.
 1. Ademas se redirecciona al componente ProcesandoPago, donde se muestra el mensaje "Procesando el pago" . Tambien se inicializa un pooling que solicita cada 5segundos a MercadoPagoService el estado del pago mercadoPagoService.Consultarestadopago cuando estadopago==”aprobado”
 1. El usuario completa el pago en Mercado Pago.
-1. Mercado Pago redirige o notifica a tu backend sobre el resultado, se detiene el pooling y se ejecuta getCarrito(), y si el estado es aprobado 9.	Cierra el carrito, actualiza el stock, pedidos pasa de pendiente a aprobado.
+1. Mercado Pago redirige o notifica a tu backend sobre el resultado, se detiene el pooling y se ejecuta getCarrito(), y si el estado es aprobado, cierra el carrito, actualiza el stock, pedidos pasa de pendiente a aprobado.
 
 **Backend**
 1. Instalar y configurar mercadopago
