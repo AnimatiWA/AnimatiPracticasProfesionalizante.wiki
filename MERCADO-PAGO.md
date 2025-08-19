@@ -1,4 +1,5 @@
 **Descripción**
+
 Esta aplicación integra Mercado Pago Checkout Pro para procesar pagos de manera segura, utilizando Angular 17 en el frontend y Django en el backend. El flujo asegura la creación, actualización y visualización de órdenes de compra, con manejo automático de estados mediante webhooks
 
 **Flujo general**
